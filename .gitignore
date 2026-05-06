@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets & local env (ne jamais versionner)
+.env
+.env.*
+*.pem
+
+# Streamlit (clés : préférer les secrets Streamlit Cloud, pas ce fichier en git)
+.streamlit/secrets.toml
+streamlit.log
